@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#d6ff3b">
+<meta name="description" content="Tidbit for iPhone: see where your time really goes. No account, no ads, nothing leaves your phone.">
+<title>Tidbit: catch your day</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<style>
+  header.wrap { padding-bottom: 3rem; }
+  .icon { width: 72px; height: 72px; border-radius: 16px; display: block; margin-bottom: 1.5rem; border: 1px solid #333; }
+  .soon { display: inline-block; margin-top: 1.5rem; padding: .7rem 1.4rem; border: 3px solid var(--lime);
+          border-radius: 999px; font-weight: 800; color: var(--lime); }
+
+  /* A small drawing of the app's main screen */
+  .phone { width: min(17rem, 80%); aspect-ratio: 9 / 18.5; margin: 3rem auto 0; background: #000; color: #fff;
+           border: 8px solid #222; border-radius: 2.6rem; overflow: hidden; display: flex; flex-direction: column; }
+  .clock { padding: 2.2rem 1.1rem 0; font-weight: 700; font-size: .7rem; text-transform: uppercase; flex: 1; }
+  .clock b { display: block; font: 900 4.6rem/1 -apple-system, system-ui, "Arial Narrow", sans-serif; font-stretch: 50%; }
+  .phone .band { padding: .55rem 1.1rem; display: flex; justify-content: space-between;
+                 font-weight: 900; font-stretch: 50%; font-size: 1.5rem; text-transform: uppercase; }
+  .phone .band::before { height: 12px; -webkit-mask-size: 120px 12px; mask-size: 120px 12px; animation: none; }
+  .phone .band:last-child { padding-bottom: 1.6rem; }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <img class="icon" src="icon.png" alt="">
+  <h1 class="small">Catch<br>your day</h1>
+  <p class="tag">See where your time really goes.</p>
+  <span class="soon">Coming soon to iPhone</span>
+  <div class="phone" role="img" aria-label="Tidbit's main screen, with time pouring into a bucket called laundry">
+    <div class="clock">Pouring into laundry<b>17:24</b></div>
+    <div class="band blue"><span>Laundry</span><span>17:24</span></div>
+    <div class="band orange"><span>Cooking</span><span>32:05</span></div>
+    <div class="band pink"><span>Email</span><span>12:40</span></div>
+    <div class="band spilled"><span>Spilled</span><span>1:08:31</span></div>
+  </div>
+</header>
+
+<main>
+<section class="band lime">
+  <div class="wrap">
+    <h2>Tap. Pour. Done.</h2>
+    <p>Tap the screen when something starts taking your time, and it pours into a bucket. Tap the liquid to stop. Whatever you don't catch is spilled.</p>
+  </div>
+</section>
+
+<section class="band blue">
+  <div class="wrap">
+    <h2>Set a limit</h2>
+    <p>Give yourself 15 minutes and watch the bucket drain. When it runs out you get a buzz, and a notification if you like. Then it counts how far over you went.</p>
+  </div>
+</section>
+
+<section class="band pink">
+  <div class="wrap">
+    <h2>See your day</h2>
+    <p>End your day to see how much of it you caught, layer by layer. Stats show your past days and where your time usually goes.</p>
+  </div>
+</section>
+
+<section class="band orange">
+  <div class="wrap">
+    <h2>At a glance</h2>
+    <p>A Home Screen widget for today, and the running timer on your Lock Screen and in the Dynamic Island.</p>
+  </div>
+</section>
+
+<section class="band cyan">
+  <div class="wrap">
+    <h2>Yours only</h2>
+    <p>No account, no ads, no tracking. Your data stays on your phone, and you can export it any time.</p>
+  </div>
+</section>
+</main>
+
+<footer class="band spilled">
+  <div class="wrap"><p><a href="index.html">Support</a> &nbsp;·&nbsp; <a href="privacy.html">Privacy policy</a></p></div>
+</footer>
+</body>
+</html>
